@@ -1,0 +1,6 @@
+{
+  "name": "ScholarLedger",
+  "description": "Grade tracker, school calendar scheduler, and tuition fee payment reminder with cross-device sync, offline access, and push notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
